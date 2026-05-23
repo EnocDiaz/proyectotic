@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Cuenta - AgroChain</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABECERA Y NAVEGACIÓN -->
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">
+                🌱 Agro<span>Chain</span>
+            </a>
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <div class="botones">
+                <!-- Botón Carrito de Compras -->
+                <button class="cart-nav-btn" aria-label="Ver Carrito">
+                    <span>🛒</span>
+                    <span class="cart-count" style="display: none;">0</span>
+                </button>
+                <a href="login.html" class="btn-login">Iniciar Sesión</a>
+                <a href="#" class="btn-registro active">Crear Cuenta</a>
+            </div>
+
+            <div class="menu-toggle" aria-label="Abrir Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PANEL LATERAL DE CARRITO -->
+    <div class="cart-overlay"></div>
+    <div class="cart-panel">
+        <div class="cart-header">
+            <h3>Carrito de Compras</h3>
+            <button class="cart-close" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cargado por JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total Estimado:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <a href="pedidos.html" class="btn-checkout">Proceder al Pedido</a>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR DE REGISTRO MULTI-PASO -->
+    <div class="auth-wrapper">
+        <div class="auth-card" style="max-width: 540px;">
+            <h2>Registro de Usuario</h2>
+            <p>Únete a la red inteligente agrícola para optimizar tus transacciones.</p>
+
+            <!-- Indicadores de Paso -->
+            <div class="step-indicator">
+                <span class="step-dot active"></span>
+                <span class="step-dot"></span>
+                <span class="step-dot"></span>
+            </div>
+
+            <form id="registerForm">
+
+                <!-- PASO 1: Información de Acceso -->
+                <div class="form-step active">
+                    <h3 style="color: var(--primary); font-size:16px; margin-bottom:20px; font-weight:600;">Paso 1:
+                        Credenciales</h3>
+
+                    <div class="form-group">
+                        <input type="text" id="reg-nombre" class="form-input" placeholder=" " required>
+                        <label for="reg-nombre" class="form-label">Nombre Completo *</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="reg-email" class="form-input" placeholder=" " required>
+                        <label for="reg-email" class="form-label">Correo Electrónico *</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" id="reg-pass" class="form-input" placeholder=" " required>
+                        <label for="reg-pass" class="form-label">Contraseña (Mín. 6 caracteres) *</label>
+                    </div>
+                </div>
+
+                <!-- PASO 2: Perfil Comercial -->
+                <div class="form-step">
+                    <h3 style="color: var(--primary); font-size:16px; margin-bottom:20px; font-weight:600;">Paso 2:
+                        Perfil y Rol</h3>
+
+                    <div class="form-group" style="text-align: left;">
+                        <select id="reg-rol" class="form-input" required style="padding-top: 10px; height: 48px;">
+                            <option value="" disabled selected>Selecciona tu rol en la cadena...</option>
+                            <option value="productor">Productor / Agricultor local</option>
+                            <option value="comprador">Comprador / Distribuidor / Mayorista</option>
+                            <option value="transportista">Logística / Transportista / Repartidor</option>
+                        </select>
+                        <label for="reg-rol" class="form-label"
+                            style="top: 0; font-size: 12px; color: var(--primary-light); font-weight: 600;">Rol del
+                            Negocio *</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="reg-negocio" class="form-input" placeholder=" " required>
+                        <label for="reg-negocio" class="form-label">Nombre del Fundo / Empresa *</label>
+                    </div>
+                </div>
+
+                <!-- PASO 3: Ubicación y Contacto -->
+                <div class="form-step">
+                    <h3 style="color: var(--primary); font-size:16px; margin-bottom:20px; font-weight:600;">Paso 3:
+                        Contacto y Confirmación</h3>
+
+                    <div class="form-group">
+                        <input type="tel" id="reg-telefono" class="form-input" placeholder=" " required>
+                        <label for="reg-telefono" class="form-label">Teléfono Celular *</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" id="reg-ubicacion" class="form-input" placeholder=" " required>
+                        <label for="reg-ubicacion" class="form-label">Ubicación / Ciudad *</label>
+                    </div>
+
+                    <div
+                        style="display: flex; align-items: flex-start; gap: 10px; text-align: left; margin-bottom: 20px;">
+                        <input type="checkbox" id="reg-terminos" required style="margin-top: 4px; cursor: pointer;">
+                        <label for="reg-terminos" style="font-size: 13px; color: var(--text-muted); cursor: pointer;">
+                            Acepto los términos y condiciones de AgroChain para la comercialización de alimentos.
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Navegación de los Pasos -->
+                <div class="form-navigation">
+                    <button type="button" id="btn-prev-step" class="btn-login" style="flex: 1;">← Atrás</button>
+                    <button type="button" id="btn-next-step" class="btn-registro" style="flex: 1.5;">Siguiente
+                        →</button>
+                </div>
+
+            </form>
+
+            <p style="margin-top: 30px; margin-bottom: 0;">
+                ¿Ya eres miembro?
+                <a href="login.html" class="auth-action-link">Inicia Sesión</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col" style="flex: 1.5;">
+                <h3>AgroChain</h3>
+                <p>
+                    Proyecto universitario líder enfocado en la transformación digital y automatización del sector
+                    agrícola, introduciendo soluciones eficientes y accesibles para los productores locales.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="productos.html">Catálogo de Productos</a></li>
+                    <li><a href="pedidos.html">Trazabilidad de Pedidos</a></li>
+                    <li><a href="contacto.html">Contacto y Ayuda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <p style="margin-bottom: 8px;">📍 Av. Agraria 123, Sector Industrial</p>
+                <p style="margin-bottom: 8px;">📞 +51 987 654 321</p>
+                <p>✉️ soporte@agrochain.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgroChain. Todos los derechos reservados.</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                <a href="#" class="social-icon" aria-label="Twitter">🐤</a>
+                <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                <a href="#" class="social-icon" aria-label="LinkedIn">💼</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="../js/script.js"></script>
+    <script>
+        // Permitir apertura del panel de compras en Registro page
+        const cartToggle = document.querySelector(".cart-nav-btn");
+        const cartPanel = document.querySelector(".cart-panel");
+        const cartClose = document.querySelector(".cart-close");
+        const cartOverlay = document.querySelector(".cart-overlay");
+
+        if (cartToggle && cartPanel && cartClose && cartOverlay) {
+            const toggleCart = () => {
+                cartPanel.classList.toggle("open");
+                cartOverlay.classList.toggle("open");
+                if (typeof renderCartItems === 'function') renderCartItems();
+            };
+
+            cartToggle.addEventListener("click", toggleCart);
+            cartClose.addEventListener("click", toggleCart);
+            cartOverlay.addEventListener("click", toggleCart);
+        }
+    </script>
+</body>
+
+</html>

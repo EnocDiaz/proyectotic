@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroChain - Modernizando la Cadena Agrícola</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABECERA Y NAVEGACIÓN -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                🌱 Agro<span>Chain</span>
+            </a>
+
+            <ul>
+                <li><a href="#" class="active">Inicio</a></li>
+                <li><a href="pages/productos.html">Productos</a></li>
+                <li><a href="pages/pedidos.html">Pedidos</a></li>
+                <li><a href="pages/contacto.html">Contacto</a></li>
+            </ul>
+
+            <div class="botones">
+                <!-- Botón Carrito de Compras -->
+                <button class="cart-nav-btn" aria-label="Ver Carrito">
+                    <span>🛒</span>
+                    <span class="cart-count" style="display: none;">0</span>
+                </button>
+                <a href="pages/login.html" class="btn-login">Iniciar Sesión</a>
+                <a href="pages/registro.html" class="btn-registro">Crear Cuenta</a>
+            </div>
+
+            <!-- Botón menú móvil -->
+            <div class="menu-toggle" aria-label="Abrir Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- PANEL LATERAL DE CARRITO (COMPARTIDO) -->
+    <div class="cart-overlay"></div>
+    <div class="cart-panel">
+        <div class="cart-header">
+            <h3>Carrito de Compras</h3>
+            <button class="cart-close" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cargado por JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total Estimado:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <a href="pages/pedidos.html" class="btn-checkout">Proceder al Pedido</a>
+        </div>
+    </div>
+
+    <!-- SECCIÓN HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Moderniza la Cadena Agrícola Inteligente</h1>
+            <p>
+                Una plataforma digital avanzada para el control de inventarios, automatización de pedidos y optimización
+                de distribución agrícola en tiempo real.
+            </p>
+            <div class="botones-hero">
+                <a href="pages/productos.html" class="btn-primary" style="padding: 15px 35px; font-size: 16px;">
+                    Comenzar Ahora
+                </a>
+                <a href="#descripcion-info" class="btn-outline"
+                    style="padding: 15px 35px; font-size: 16px; margin-left: 15px;">
+                    Saber Más
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SERVICIOS -->
+    <section class="servicios reveal">
+        <div class="section-header">
+            <h2>Servicios Inteligentes</h2>
+            <p>Descubre las soluciones tecnológicas que AgroChain ofrece para potenciar los agronegocios.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <span class="card-icon">📊</span>
+                <h3>Inventario Inteligente</h3>
+                <p>
+                    Monitorea existencias de cosechas y productos agrícolas en tiempo real con alertas automatizadas
+                    para evitar desabasto y pérdidas.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">📦</span>
+                <h3>Pedidos Online</h3>
+                <p>
+                    Facilita transacciones comerciales transparentes, permitiendo compras y ventas rápidas directamente
+                    desde el campo al distribuidor.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">🚛</span>
+                <h3>Distribución Eficiente</h3>
+                <p>
+                    Optimiza las rutas de transporte y logística de entrega para asegurar que los productos perecederos
+                    lleguen frescos y a tiempo.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DESCRIPCIÓN E INFORMACIÓN -->
+    <section id="descripcion-info" class="descripcion reveal">
+        <h2>¿Qué hace AgroChain?</h2>
+        <p>
+            AgroChain es un ecosistema digital diseñado específicamente para acortar la brecha entre productores
+            agrícolas, centros de distribución y compradores finales. Al digitalizar el flujo de trabajo tradicional,
+            nuestra plataforma reduce desperdicios, garantiza un control preciso del inventario y automatiza las
+            solicitudes de pedidos.
+            Facilitamos la toma de decisiones basada en datos reales, elevando la rentabilidad y asegurando la
+            sostenibilidad del sector agrícola.
+        </p>
+    </section>
+
+    <!-- SECCIÓN BENEFICIOS -->
+    <section class="beneficios reveal">
+        <div class="section-header">
+            <h2>Beneficios Clave de la Plataforma</h2>
+            <p>Efectividad, rentabilidad y control absoluto de tu cadena de suministro.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <span class="card-icon">⚡</span>
+                <h3>Mayor Productividad</h3>
+                <p>
+                    Reemplaza los registros manuales en papel por un sistema automatizado ágil que ahorra tiempo
+                    administrativo valioso.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">🍎</span>
+                <h3>Reducción de Mermas</h3>
+                <p>
+                    Gestiona fechas de caducidad e inventario de manera óptima para minimizar la pérdida de productos
+                    perecederos.
+                </p>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">🎯</span>
+                <h3>Monitoreo en Tiempo Real</h3>
+                <p>
+                    Consulta de forma inmediata el estatus y ubicación de tus pedidos, facilitando la planificación
+                    comercial y operativa.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN ESTADÍSTICAS -->
+    <section class="estadisticas reveal">
+        <div class="stat-item">
+            <span class="stat-number" data-target="250">0</span>
+            <span class="stat-label">Clientes Activos</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="1200">0</span>
+            <span class="stat-label">Ventas Realizadas</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="500">0</span>
+            <span class="stat-label">Productos Listados</span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col" style="flex: 1.5;">
+                <h3>AgroChain</h3>
+                <p>
+                    Proyecto universitario líder enfocado en la transformación digital y automatización del sector
+                    agrícola, introduciendo soluciones eficientes y accesibles para los productores locales.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="pages/productos.html">Catálogo de Productos</a></li>
+                    <li><a href="pages/pedidos.html">Trazabilidad de Pedidos</a></li>
+                    <li><a href="pages/contacto.html">Contacto y Ayuda</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <p style="margin-bottom: 8px;">📍 Av. Agraria 123, Sector Industrial</p>
+                <p style="margin-bottom: 8px;">📞 +51 987 654 321</p>
+                <p>✉️ soporte@agrochain.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgroChain. Todos los derechos reservados.</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Facebook">📘</a>
+                <a href="#" class="social-icon" aria-label="Twitter">🐤</a>
+                <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                <a href="#" class="social-icon" aria-label="LinkedIn">💼</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script>
+        // Permitir apertura del panel de compras en la Home page
+        const cartToggle = document.querySelector(".cart-nav-btn");
+        const cartPanel = document.querySelector(".cart-panel");
+        const cartClose = document.querySelector(".cart-close");
+        const cartOverlay = document.querySelector(".cart-overlay");
+
+        if (cartToggle && cartPanel && cartClose && cartOverlay) {
+            const toggleCart = () => {
+                cartPanel.classList.toggle("open");
+                cartOverlay.classList.toggle("open");
+                if (typeof renderCartItems === 'function') renderCartItems();
+            };
+
+            cartToggle.addEventListener("click", toggleCart);
+            cartClose.addEventListener("click", toggleCart);
+            cartOverlay.addEventListener("click", toggleCart);
+        }
+    </script>
+</body>
+
+</html>
